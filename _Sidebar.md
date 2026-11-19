@@ -9,5 +9,6 @@
 - [Gateway](gateway)
 - [Layout: chart and services](layout)
 - [Mobile node](node-app)
+- [Multi-device sharding (research)](sharding-research)
 - [Web app](ui)
 - [Web node](web-node)
